@@ -90,7 +90,11 @@ The underlying data for every table and figure below is in [results/](https://gi
 
 ### RQ3
 
+**Table 3: JS divergence over all glossary terms**
+
 ![rq3-table3](https://github.com/less-lab-uva/SaFeGen/blob/main/Figures/paper/rq3_table3.png)
+
+**Table 4: JS divergence over terms the precondition does not name**
 
 ![rq3-table4](https://github.com/less-lab-uva/SaFeGen/blob/main/Figures/paper/rq3_table4.png)
 
