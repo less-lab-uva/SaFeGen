@@ -86,19 +86,21 @@ The underlying data for every table and figure below is in [results/](https://gi
 
 ### RQ2
 
+**KID between the training data and the generated data by Flux and $L_R$**
+
 ![rq2](https://github.com/less-lab-uva/SaFeGen/blob/main/Figures/paper/rq2_table2.png)
 
 ### RQ3
 
-**Table 3: JS divergence over all glossary terms**
+**JS divergence over all glossary terms**
 
 ![rq3-table3](https://github.com/less-lab-uva/SaFeGen/blob/main/Figures/paper/rq3_table3.png)
 
-**Table 4: JS divergence over terms the precondition does not name**
+**JS divergence over terms the precondition does not name**
 
 ![rq3-table4](https://github.com/less-lab-uva/SaFeGen/blob/main/Figures/paper/rq3_table4.png)
 
-**Dissertation Appendix Table 1: 95% bootstrap interval of the JS-divergence difference between Flux and $L_R$** (a difference above zero means $L_R$ is closer to $D_p$)
+**95% bootstrap interval of the JS-divergence difference between Flux and $L_R$ (a difference above zero means $L_R$ is closer to $D_p$)**
 
 |SGSM|S1|S2|S3|S4|S5|S6|S7|
 |:--|--:|--:|--:|--:|--:|--:|--:|
