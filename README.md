@@ -98,6 +98,8 @@ The underlying data for every table and figure below is in [results/](https://gi
 
 ![rq3-table4](https://github.com/less-lab-uva/SaFeGen/blob/main/Figures/paper/rq3_table4.png)
 
+**Dissertation Appendix Table 1: 95% bootstrap interval of the JS-divergence difference between Flux and $L_R$** (a difference above zero means $L_R$ is closer to $D_p$)
+
 |SGSM|S1|S2|S3|S4|S5|S6|S7|
 |:--|--:|--:|--:|--:|--:|--:|--:|
 |Difference|0.0281|0.2080|0.1690|0.1998|0.0990|0.1483|0.2717|
