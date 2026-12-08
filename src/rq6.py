@@ -12,8 +12,6 @@ import shutil
 import argparse
 import subprocess
 
-import numpy as np
-
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "rq6", "deephyperion", "scripts"))
 
@@ -34,13 +32,14 @@ DEEPHYPERION_DIR = os.path.join(HERE, "rq6", "deephyperion")
 OUT_ROOT = os.path.join("output", "rq6")
 
 
-# Loads the MNIST test set the same way DeepHyperion-CS itself does, and indexes it by digit label.
+# Loads the MNIST test set and indexes it by digit label; torchvision's MNIST and DeepHyperion-CS's
+# own keras-loaded MNIST both read the same canonical, unshuffled test set, so indices agree between them.
 def load_mnist_test():
-    import keras
-    (_, _), (_, y_test) = keras.datasets.mnist.load_data()
+    from torchvision.datasets import MNIST
+    ds = MNIST(root="data", train=False, download=True)
     by_digit = {}
-    for digit in set(y_test.tolist()):
-        by_digit[digit] = np.where(y_test == digit)[0].tolist()
+    for i, y in enumerate(ds.targets.tolist()):
+        by_digit.setdefault(y, []).append(i)
     return by_digit
 
 
