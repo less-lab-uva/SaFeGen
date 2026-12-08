@@ -188,5 +188,5 @@
       "closer_to_dp": "L_R"
     }
   },
-  "_source": "Tables 3 and 4, SaFeGen paper; Appendix Table 1, SaFeDNN dissertation (95% bootstrap CI)"
+  "_source": "Tables 2-4 and 7, SaFeGen paper; JS-divergence-difference 95% bootstrap CI"
 }
