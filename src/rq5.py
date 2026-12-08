@@ -13,19 +13,23 @@ import os
 import sys
 import argparse
 
-file_loc = "rbt4dnn/imagenet/Imagenet_Metadata.csv"
+file_loc = "data/imagenet/Imagenet_Metadata.csv"
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
+
+# reads the ImageNet class names in metadata order
 def find_classes():
     df = pd.read_csv(file_loc)
     classes = [c.split(",")[0] for c in list(df["Class Name"])]
     return classes
 
+
 def class_id_to_label(i, labels):
     return labels[i]
 
+
+# walks WordNet to collect the ImageNet leaf classes below a node
 def find_imagenet_leaf_nodes(synset, imagenet_synsets):
-    
     leaf_nodes = []
 
     def dfs(node):
@@ -42,6 +46,8 @@ def find_imagenet_leaf_nodes(synset, imagenet_synsets):
     dfs(synset)
     return leaf_nodes
 
+
+# resolves a requirement's postcondition word to the set of ImageNet class names below it
 def find_postcondition(postcondition, sensenumber):
     imagenet_synsets = set()
     with open(file_loc, "r") as f:
@@ -52,14 +58,16 @@ def find_postcondition(postcondition, sensenumber):
             pos = wordid[0]
             offset = int(wordid[1:])
             imagenet_synsets.add(wn.synset_from_pos_and_offset(pos, offset).name())
-    
-    internal_node = wn.synset(postcondition+".n."+sensenumber) 
+
+    internal_node = wn.synset(postcondition+".n."+sensenumber)
     leaf_synsets = find_imagenet_leaf_nodes(internal_node, imagenet_synsets)
     postcondition_class = []
     for synset in leaf_synsets:
         postcondition_class.append(synset.name().split(".")[0].replace('_',' '))
     return postcondition_class
 
+
+# loads one of the three ImageNet LCs (VOLO-D5, CAformer-M36, EfficientNet-B8)
 def load_model(modelname):
     model_type = {
         'VOLO D5' : 'volo_d5_224.sail_in1k',
@@ -71,17 +79,19 @@ def load_model(modelname):
     model.to(device)
     return model
 
-def rq4(req, modelname, postclass, labels):
-    if os.path.exists(f"imagenet_{req}_{modelname}_passrate.txt"):
-        os.remove(f"imagenet_{req}_{modelname}_passrate.txt")
-    if os.path.exists(f"imagenet_{req}_{modelname}_failcases.txt"):
-        os.remove(f"imagenet_{req}_{modelname}_failcases.txt")
-    if os.path.exists(f"imagenet_{req}_{modelname}_failcases.csv"):
-        os.remove(f"imagenet_{req}_{modelname}_failcases.csv") 
-    
+
+# runs one LC over 10,000 generated images of a requirement and records the predicted class of each failing test
+def rq5(req, modelname, postclass, labels):
+    if os.path.exists(f"results/imagenet_{req}_{modelname}_passrate.txt"):
+        os.remove(f"results/imagenet_{req}_{modelname}_passrate.txt")
+    if os.path.exists(f"results/imagenet_{req}_{modelname}_failcases.txt"):
+        os.remove(f"results/imagenet_{req}_{modelname}_failcases.txt")
+    if os.path.exists(f"results/imagenet_{req}_{modelname}_failcases.csv"):
+        os.remove(f"results/imagenet_{req}_{modelname}_failcases.csv")
+
     column = ["Id", "Decision_by_Model"]
     df = pd.DataFrame(columns = column)
-    
+
     img_dir = f"output/imagenet_{req}/sample_gen"
     img_files = [f for f in os.listdir(img_dir) if f.endswith('.png')]
     assert len(img_files) == 10000, "incorrect sample size"
@@ -95,7 +105,6 @@ def rq4(req, modelname, postclass, labels):
     for it in range(10):
         pass_cases = []
         fail_cases = []
-        # with torch.no_grad():
         images = [Image.open(os.path.join(img_dir, f"{fname}.png")) for fname in range(it*img_per_cycle, (it+1)*img_per_cycle)]
         for index, img in enumerate(images):
             output = model(transforms(img).to(device).unsqueeze(0))
@@ -108,18 +117,17 @@ def rq4(req, modelname, postclass, labels):
                 new_row = {column[0]: it*img_per_cycle+index, column[1]: pred_class}
                 df.loc[len(df)] = new_row
                 print(pred_class)
-        with open(f"imagenet_{req}_{modelname}_passrate.txt", "a") as f:
+        with open(f"results/imagenet_{req}_{modelname}_passrate.txt", "a") as f:
             f.write(f"Iteration {it} Pass Rate : "+str((img_per_cycle-len(fail_cases))/img_per_cycle)+"\n")
-        with open(f"imagenet_{req}_{modelname}_failcases.txt", "a") as f:
+        with open(f"results/imagenet_{req}_{modelname}_failcases.txt", "a") as f:
             f.write(f"Iteration {it} fail cases : "+str(fail_cases)+"\n")
         print(f"Iteration {it} Pass Rate : "+str((img_per_cycle-len(fail_cases))/img_per_cycle))
-    df.to_csv(f"imagenet_{req}_{modelname}_failcases.csv")
+    df.to_csv(f"results/imagenet_{req}_{modelname}_failcases.csv")
 
 
+# runs all three ImageNet LCs for one requirement
 def main(args):
-    ######find the name of the classes
     labels = find_classes()
-    #######find the postcondition classes
     postcondition = {
         "r1" : "bird",
         "r2" : "ungulate",
@@ -131,16 +139,12 @@ def main(args):
     postclass = find_postcondition(postcondition = postcondition[req], sensenumber = "01")
 
     for m in modelname:
-        print(f"rq4 for model {m} starting....")
-        rq4(req, m, postclass, labels)
-
-    
-    
-    
+        print(f"rq5 for model {m} starting....")
+        rq5(req, m, postclass, labels)
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description = "rq4 for Imagenet")
+    parser = argparse.ArgumentParser(description = "rq5 for Imagenet")
     parser.add_argument('--req', default = "r1", type = str)
     args = parser.parse_args()
     main(args)
