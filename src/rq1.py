@@ -628,10 +628,17 @@ def get_predictions_and_labels(model, loader, device, neg):
     return preds, all_labels
 
 
+# splits a 0/1 prediction list into num_bins consecutive chunks and returns each chunk's match percentage
+def binned_match_percentages(preds, num_bins):
+    bin_size = len(preds) // num_bins
+    return [100 * sum(preds[i * bin_size:(i + 1) * bin_size]) / bin_size for i in range(num_bins)]
+
+
 # computes precondition match for SGSM requirements over test and generated data
 def main_sgsm(args):
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     results = {}
+    plot_data = {"test": [], "gen": []}
 
     for r, features in SGSM_REQUIREMENTS.items():
         print(f"Requirement {r}")
@@ -689,12 +696,15 @@ def main_sgsm(args):
                     req_acc_gen.append(1)
         results[r]['req_acc_gen'] = req_acc_gen
 
-    import pickle
+        plot_data["test"].append(100 * sum(req_acc) / len(req_acc))
+        plot_data["gen"].append(binned_match_percentages(req_acc_gen, args.num_sampling_epoch))
+
     os.makedirs("output", exist_ok=True)
-    with open("output/rq1_sgsm.pkl", "wb") as f:
-        pickle.dump(results, f)
-    with open("output/rq1_sgsm.json", "w") as f:
+    with open("output/rq1_sgsm_fulldata.json", "w") as f:
         json.dump(results, f, indent=4)
+    os.makedirs("results", exist_ok=True)
+    with open("results/rq1_sgsm.json", "w") as f:
+        json.dump(plot_data, f, indent=4)
 
 
 # ---------------------------------------------------------------------------
@@ -1023,6 +1033,7 @@ if __name__=='__main__':
     p_sgsm = sub.add_parser('sgsm')
     p_sgsm.add_argument('--test_set_path', type=Path, default="data/sgsm_test_dataset.csv")
     p_sgsm.add_argument('--gen_set_path', type=Path, default="data/generated_data/")
+    p_sgsm.add_argument('--num_sampling_epoch', default=10, type=int)
 
     p_imagenet = sub.add_parser('imagenet')
     p_imagenet.add_argument('--mode', choices=['group', 'merge'], default='group')
