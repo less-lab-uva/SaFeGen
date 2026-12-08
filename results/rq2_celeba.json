@@ -1,0 +1,45 @@
+{
+  "r1": {
+    "id": "C1",
+    "kid_flux": 0.123,
+    "kid_lora_human": 0.072,
+    "kid_lora": 0.097
+  },
+  "r2": {
+    "id": "C2",
+    "kid_flux": 0.097,
+    "kid_lora_human": 0.086,
+    "kid_lora": 0.108
+  },
+  "r3": {
+    "id": "C3",
+    "kid_flux": 0.117,
+    "kid_lora_human": 0.088,
+    "kid_lora": 0.085
+  },
+  "r4": {
+    "id": "C4",
+    "kid_flux": 0.078,
+    "kid_lora_human": 0.057,
+    "kid_lora": 0.084
+  },
+  "r5": {
+    "id": "C5",
+    "kid_flux": 0.058,
+    "kid_lora_human": 0.049,
+    "kid_lora": 0.058
+  },
+  "r6": {
+    "id": "C6",
+    "kid_flux": 0.094,
+    "kid_lora_human": 0.058,
+    "kid_lora": 0.057
+  },
+  "r7": {
+    "id": "C7",
+    "kid_flux": 0.11,
+    "kid_lora_human": 0.076,
+    "kid_lora": 0.086
+  },
+  "_source": "Table 2, SaFeGen paper"
+}

@@ -1,0 +1,219 @@
+{
+  "_source": "Table 6, SaFeGen paper (plus RQ5 narrative text for pass rates)",
+  "r1": {
+    "id": "I1",
+    "models": {
+      "V-D5": {
+        "n_failing": 27,
+        "top_classes": [
+          [
+            "Worm Fence",
+            40.7
+          ],
+          [
+            "Croquet Ball",
+            7.4
+          ],
+          [
+            "Pole",
+            7.4
+          ]
+        ]
+      },
+      "C-M36": {
+        "n_failing": 26,
+        "top_classes": [
+          [
+            "Worm Fence",
+            53.8
+          ],
+          [
+            "12 classes, 1 test each",
+            3.8
+          ]
+        ]
+      },
+      "E-B8": {
+        "n_failing": 9,
+        "top_classes": [
+          [
+            "Worm Fence",
+            33.3
+          ],
+          [
+            "6 classes, 1 test each",
+            11.1
+          ]
+        ]
+      }
+    }
+  },
+  "r2": {
+    "id": "I2",
+    "models": {
+      "V-D5": {
+        "n_failing": 138,
+        "top_classes": [
+          [
+            "Kelpie",
+            34.8
+          ],
+          [
+            "Brown Bear",
+            10.9
+          ],
+          [
+            "African Elephant",
+            7.2
+          ]
+        ]
+      },
+      "C-M36": {
+        "n_failing": 252,
+        "top_classes": [
+          [
+            "Worm Fence",
+            17.9
+          ],
+          [
+            "Kelpie",
+            16.3
+          ],
+          [
+            "Brown Bear",
+            11.1
+          ]
+        ]
+      },
+      "E-B8": {
+        "n_failing": 112,
+        "top_classes": [
+          [
+            "Brown Bear",
+            13.4
+          ],
+          [
+            "White Wolf",
+            13.4
+          ],
+          [
+            "Chow",
+            7.1
+          ]
+        ]
+      }
+    }
+  },
+  "r3": {
+    "id": "I3",
+    "models": {
+      "V-D5": {
+        "n_failing": 163,
+        "top_classes": [
+          [
+            "Barn Spider",
+            91.4
+          ],
+          [
+            "Tick",
+            4.3
+          ],
+          [
+            "Harvestman",
+            2.5
+          ]
+        ]
+      },
+      "C-M36": {
+        "n_failing": 118,
+        "top_classes": [
+          [
+            "Barn Spider",
+            83.1
+          ],
+          [
+            "Tick",
+            7.6
+          ],
+          [
+            "Harvestman",
+            5.1
+          ]
+        ]
+      },
+      "E-B8": {
+        "n_failing": 223,
+        "top_classes": [
+          [
+            "Barn Spider",
+            67.3
+          ],
+          [
+            "Tick",
+            12.6
+          ],
+          [
+            "Harvestman",
+            12.1
+          ]
+        ]
+      }
+    }
+  },
+  "r4": {
+    "id": "I4",
+    "models": {
+      "V-D5": {
+        "n_failing": 374,
+        "top_classes": [
+          [
+            "Alligator Lizard",
+            47.1
+          ],
+          [
+            "Banded Gecko",
+            12.3
+          ],
+          [
+            "Common Newt",
+            5.3
+          ]
+        ]
+      },
+      "C-M36": {
+        "n_failing": 620,
+        "top_classes": [
+          [
+            "Banded Gecko",
+            31.0
+          ],
+          [
+            "Alligator Lizard",
+            27.1
+          ],
+          [
+            "Common Newt",
+            12.9
+          ]
+        ]
+      },
+      "E-B8": {
+        "n_failing": 242,
+        "top_classes": [
+          [
+            "Alligator Lizard",
+            31.0
+          ],
+          [
+            "Banded Gecko",
+            22.3
+          ],
+          [
+            "Common Newt",
+            7.9
+          ]
+        ]
+      }
+    }
+  }
+}

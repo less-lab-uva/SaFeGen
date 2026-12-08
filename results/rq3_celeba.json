@@ -1,0 +1,101 @@
+{
+  "r1": {
+    "id": "C1",
+    "js_all_terms": {
+      "flux": 0.1568,
+      "lora_human": 0.1046,
+      "lora": 0.1254,
+      "floor_x1e-4": 1.8
+    },
+    "js_non_precondition_terms": {
+      "flux": 0.1655,
+      "lora_human": 0.1018,
+      "lora": 0.1253
+    }
+  },
+  "r2": {
+    "id": "C2",
+    "js_all_terms": {
+      "flux": 0.1382,
+      "lora_human": 0.1552,
+      "lora": 0.1257,
+      "floor_x1e-4": 1.8
+    },
+    "js_non_precondition_terms": {
+      "flux": 0.1378,
+      "lora_human": 0.1327,
+      "lora": 0.1103
+    }
+  },
+  "r3": {
+    "id": "C3",
+    "js_all_terms": {
+      "flux": 0.0358,
+      "lora_human": 0.0245,
+      "lora": 0.0371,
+      "floor_x1e-4": 1.8
+    },
+    "js_non_precondition_terms": {
+      "flux": 0.0264,
+      "lora_human": 0.018,
+      "lora": 0.0326
+    }
+  },
+  "r4": {
+    "id": "C4",
+    "js_all_terms": {
+      "flux": 0.1321,
+      "lora_human": 0.0786,
+      "lora": 0.1237,
+      "floor_x1e-4": 1.8
+    },
+    "js_non_precondition_terms": {
+      "flux": 0.1063,
+      "lora_human": 0.0626,
+      "lora": 0.1123
+    }
+  },
+  "r5": {
+    "id": "C5",
+    "js_all_terms": {
+      "flux": 0.0649,
+      "lora_human": 0.0432,
+      "lora": 0.0403,
+      "floor_x1e-4": 1.7
+    },
+    "js_non_precondition_terms": {
+      "flux": 0.0689,
+      "lora_human": 0.047,
+      "lora": 0.0484
+    }
+  },
+  "r6": {
+    "id": "C6",
+    "js_all_terms": {
+      "flux": 0.0849,
+      "lora_human": 0.0184,
+      "lora": 0.0154,
+      "floor_x1e-4": 1.8
+    },
+    "js_non_precondition_terms": {
+      "flux": 0.0928,
+      "lora_human": 0.0204,
+      "lora": 0.0171
+    }
+  },
+  "r7": {
+    "id": "C7",
+    "js_all_terms": {
+      "flux": 0.192,
+      "lora_human": 0.1029,
+      "lora": 0.114,
+      "floor_x1e-4": 1.8
+    },
+    "js_non_precondition_terms": {
+      "flux": 0.0166,
+      "lora_human": 0.0125,
+      "lora": 0.0305
+    }
+  },
+  "_source": "Tables 3 and 4, SaFeGen paper"
+}

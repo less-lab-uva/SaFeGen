@@ -1,0 +1,148 @@
+{
+  "_source": "Table 5, SaFeGen paper",
+  "cases": [
+    {
+      "id": "S1",
+      "dataset": "sgsm",
+      "req": "r1",
+      "label_source": null,
+      "ptp": 65.4,
+      "pmp": 88.3,
+      "ci_95": [
+        72.3,
+        95.6
+      ],
+      "fp_rate": 4.0
+    },
+    {
+      "id": "S2",
+      "dataset": "sgsm",
+      "req": "r2",
+      "label_source": null,
+      "ptp": 13.4,
+      "pmp": 86.7,
+      "ci_95": [
+        70.3,
+        94.7
+      ],
+      "fp_rate": 11.5
+    },
+    {
+      "id": "S3",
+      "dataset": "sgsm",
+      "req": "r3",
+      "label_source": null,
+      "ptp": 88.7,
+      "pmp": 0.0,
+      "ci_95": [
+        0.0,
+        11.4
+      ],
+      "fp_rate": 11.3
+    },
+    {
+      "id": "C2",
+      "dataset": "celeba",
+      "req": "r2",
+      "label_source": "human",
+      "ptp": 87.9,
+      "pmp": 100.0,
+      "ci_95": [
+        88.6,
+        100.0
+      ],
+      "fp_rate": 0.0
+    },
+    {
+      "id": "C6",
+      "dataset": "celeba",
+      "req": "r6",
+      "label_source": "human",
+      "ptp": 79.6,
+      "pmp": 100.0,
+      "ci_95": [
+        88.6,
+        100.0
+      ],
+      "fp_rate": 0.0
+    },
+    {
+      "id": "C7",
+      "dataset": "celeba",
+      "req": "r7",
+      "label_source": "human",
+      "ptp": 80.6,
+      "pmp": 98.3,
+      "ci_95": [
+        85.9,
+        99.8
+      ],
+      "fp_rate": 0.3
+    },
+    {
+      "id": "C2",
+      "dataset": "celeba",
+      "req": "r2",
+      "label_source": "vqa",
+      "ptp": 76.5,
+      "pmp": 100.0,
+      "ci_95": [
+        88.6,
+        100.0
+      ],
+      "fp_rate": 0.0
+    },
+    {
+      "id": "C3",
+      "dataset": "celeba",
+      "req": "r3",
+      "label_source": "vqa",
+      "ptp": 89.5,
+      "pmp": 100.0,
+      "ci_95": [
+        88.6,
+        100.0
+      ],
+      "fp_rate": 0.0
+    },
+    {
+      "id": "C5",
+      "dataset": "celeba",
+      "req": "r5",
+      "label_source": "vqa",
+      "ptp": 88.4,
+      "pmp": 100.0,
+      "ci_95": [
+        88.6,
+        100.0
+      ],
+      "fp_rate": 0.0
+    },
+    {
+      "id": "C6",
+      "dataset": "celeba",
+      "req": "r6",
+      "label_source": "vqa",
+      "ptp": 87.5,
+      "pmp": 100.0,
+      "ci_95": [
+        88.6,
+        100.0
+      ],
+      "fp_rate": 0.0
+    },
+    {
+      "id": "M3",
+      "dataset": "mnist",
+      "req": "r3",
+      "label_source": null,
+      "ptp": 69.4,
+      "pmp": 83.3,
+      "ci_95": [
+        66.4,
+        92.7
+      ],
+      "fp_rate": 5.1
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "r1": {
+    "id": "I1",
+    "js_all_terms": {
+      "flux": 0.0197,
+      "lora": 0.0126,
+      "floor_x1e-4": 1.4
+    },
+    "js_non_precondition_terms": {
+      "flux": 0.0241,
+      "lora": 0.0152
+    }
+  },
+  "r2": {
+    "id": "I2",
+    "js_all_terms": {
+      "flux": 0.0098,
+      "lora": 0.012
+    },
+    "js_non_precondition_terms": {
+      "flux": 0.0089,
+      "lora": 0.0116
+    }
+  },
+  "r3": {
+    "id": "I3",
+    "js_all_terms": {
+      "flux": 0.0268,
+      "lora": 0.0234,
+      "floor_x1e-4": 1.7
+    },
+    "js_non_precondition_terms": {
+      "flux": 0.0266,
+      "lora": 0.0226
+    }
+  },
+  "r4": {
+    "id": "I4",
+    "js_all_terms": {
+      "flux": 0.0755,
+      "lora": 0.0036,
+      "floor_x1e-4": 1.9
+    },
+    "js_non_precondition_terms": {
+      "flux": 0.0314,
+      "lora": 0.0047
+    }
+  },
+  "_source": "Tables 3 and 4, SaFeGen paper"
+}

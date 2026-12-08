@@ -1,0 +1,23 @@
+{
+  "r1": {
+    "id": "I1",
+    "kid_flux": 0.08193,
+    "kid_lora": 0.0541
+  },
+  "r2": {
+    "id": "I2",
+    "kid_flux": 0.06114,
+    "kid_lora": 0.04429
+  },
+  "r3": {
+    "id": "I3",
+    "kid_flux": 0.08264,
+    "kid_lora": 0.07458
+  },
+  "r4": {
+    "id": "I4",
+    "kid_flux": 0.17669,
+    "kid_lora": 0.02806
+  },
+  "_source": "Table 2, SaFeGen paper"
+}

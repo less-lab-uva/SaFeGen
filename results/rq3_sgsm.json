@@ -1,0 +1,87 @@
+{
+  "r1": {
+    "id": "S1",
+    "js_all_terms": {
+      "flux": 0.0709,
+      "lora": 0.0428,
+      "floor_x1e-4": 1.9
+    },
+    "js_non_precondition_terms": {
+      "flux": 0.0551,
+      "lora": 0.0377
+    }
+  },
+  "r2": {
+    "id": "S2",
+    "js_all_terms": {
+      "flux": 0.2444,
+      "lora": 0.0364,
+      "floor_x1e-4": 1.8
+    },
+    "js_non_precondition_terms": {
+      "flux": 0.1503,
+      "lora": 0.0344
+    }
+  },
+  "r3": {
+    "id": "S3",
+    "js_all_terms": {
+      "flux": 0.2167,
+      "lora": 0.0477,
+      "floor_x1e-4": 1.8
+    },
+    "js_non_precondition_terms": {
+      "flux": 0.0909,
+      "lora": 0.0433
+    }
+  },
+  "r4": {
+    "id": "S4",
+    "js_all_terms": {
+      "flux": 0.2229,
+      "lora": 0.0231,
+      "floor_x1e-4": 1.5
+    },
+    "js_non_precondition_terms": {
+      "flux": 0.2007,
+      "lora": 0.0218
+    }
+  },
+  "r5": {
+    "id": "S5",
+    "js_all_terms": {
+      "flux": 0.1348,
+      "lora": 0.0358,
+      "floor_x1e-4": 1.5
+    },
+    "js_non_precondition_terms": {
+      "flux": 0.1254,
+      "lora": 0.0329
+    }
+  },
+  "r6": {
+    "id": "S6",
+    "js_all_terms": {
+      "flux": 0.1863,
+      "lora": 0.038,
+      "floor_x1e-4": 1.8
+    },
+    "js_non_precondition_terms": {
+      "flux": 0.1008,
+      "lora": 0.0425
+    }
+  },
+  "r7": {
+    "id": "S7",
+    "js_all_terms": {
+      "flux": 0.2961,
+      "lora": 0.0244,
+      "floor_x1e-4": 1.8
+    },
+    "js_non_precondition_terms": {
+      "flux": 0.2426,
+      "lora": 0.0168
+    }
+  },
+  "_source": "Tables 3 and 4, SaFeGen paper"
+}

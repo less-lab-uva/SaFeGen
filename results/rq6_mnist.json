@@ -1,0 +1,143 @@
+{
+  "_source": "Table 7, SaFeGen paper",
+  "r1": {
+    "id": "M1",
+    "L_R": {
+      "valid": 9763,
+      "failing": 8,
+      "kid": null
+    },
+    "DeepHyperion-CS": {
+      "valid": 1067,
+      "failing": 11,
+      "kid": 0.066
+    },
+    "Image Transform": {
+      "valid": 2245,
+      "failing": 784,
+      "kid": 0.105
+    }
+  },
+  "r2": {
+    "id": "M2",
+    "L_R": {
+      "valid": 9754,
+      "failing": 248,
+      "kid": 0.098
+    },
+    "DeepHyperion-CS": {
+      "valid": 13,
+      "failing": 2,
+      "kid": null
+    },
+    "Image Transform": {
+      "valid": 8,
+      "failing": 1,
+      "kid": null
+    }
+  },
+  "r3": {
+    "id": "M3",
+    "L_R": {
+      "valid": 9600,
+      "failing": 2760,
+      "kid": 0.084
+    },
+    "DeepHyperion-CS": {
+      "valid": 0,
+      "failing": 0,
+      "kid": null
+    },
+    "Image Transform": {
+      "valid": 0,
+      "failing": 0,
+      "kid": null
+    }
+  },
+  "r4": {
+    "id": "M4",
+    "L_R": {
+      "valid": 9263,
+      "failing": 102,
+      "kid": 0.102
+    },
+    "DeepHyperion-CS": {
+      "valid": 1110,
+      "failing": 31,
+      "kid": 0.075
+    },
+    "Image Transform": {
+      "valid": 1276,
+      "failing": 30,
+      "kid": 0.106
+    }
+  },
+  "r5": {
+    "id": "M5",
+    "L_R": {
+      "valid": 9178,
+      "failing": 11,
+      "kid": 0.037
+    },
+    "DeepHyperion-CS": {
+      "valid": 352,
+      "failing": 26,
+      "kid": 0.086
+    },
+    "Image Transform": {
+      "valid": 339,
+      "failing": 42,
+      "kid": 0.058
+    }
+  },
+  "r6": {
+    "id": "M6",
+    "L_R": {
+      "valid": 9623,
+      "failing": 142,
+      "kid": 0.047
+    },
+    "DeepHyperion-CS": {
+      "valid": 433,
+      "failing": 31,
+      "kid": 0.108
+    },
+    "Image Transform": {
+      "valid": 492,
+      "failing": 208,
+      "kid": 0.13
+    }
+  },
+  "r7": {
+    "id": "M7",
+    "L_R": {
+      "valid": 8742,
+      "failing": 91,
+      "kid": 0.084
+    },
+    "DeepHyperion-CS": {
+      "valid": 211,
+      "failing": 0,
+      "kid": null
+    },
+    "Image Transform": {
+      "valid": 750,
+      "failing": 53,
+      "kid": 0.161
+    }
+  },
+  "total": {
+    "L_R": {
+      "valid": 65923,
+      "failing": 3362
+    },
+    "DeepHyperion-CS": {
+      "valid": 3186,
+      "failing": 101
+    },
+    "Image Transform": {
+      "valid": 5110,
+      "failing": 1118
+    }
+  }
+}
