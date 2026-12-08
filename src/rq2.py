@@ -11,6 +11,7 @@ from torchvision import transforms
 
 from torchmetrics.image.kid import KernelInceptionDistance
 
+# computes KID between real precondition-filtered images and generated images, per requirement
 def main(args):
     req = ['r1', 'r2', 'r3', 'r4', 'r5', 'r6', 'r7']
     for r in req:
@@ -20,21 +21,21 @@ def main(args):
 
         input2 = f'output/flux_{args.dataset}_{r}/sample_gen'
         metrics_dict = torch_fidelity.calculate_metrics(
-            input1=input1, 
-            input2=input2, 
-            cuda=torch.cuda.is_available(), 
+            input1=input1,
+            input2=input2,
+            cuda=torch.cuda.is_available(),
             kid=True,
             kid_subset_size = 100
         )
         print(metrics_dict)
         print('\n\n')
 
-    
+
 
 if __name__=='__main__':
     parser = argparse.ArgumentParser(description='Arguments for rq2')
     parser.add_argument('--dataset', default='mnist', type=str)
 
     args = parser.parse_args()
-    
+
     main(args)
