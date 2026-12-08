@@ -29,13 +29,13 @@ field gives the paper's label for cross-reference.
   does not name; matches Tables 3 and 4. Each requirement's `js_all_terms`
   now also carries `js_distance` (the square root of the divergence),
   transcribed from Table 4.2 of the dissertation and cross-checked against
-  the divergence values already here. Still missing: the 95% bootstrap
-  confidence interval of the JS-divergence difference between Flux and L_R
-  (Appendix A.1 of the dissertation, "Bootstrap Intervals of the JS
-  Divergence Difference") — that appendix lives in a 119MB PDF we could not
-  fetch (too large for this session's Drive-read and Drive-download paths
-  alike); it needs either a smaller export of just those pages, or the raw
-  resampling data re-run. The `*_rq3.txt`/`.out` files are the raw per-term
+  the divergence values already here. Each requirement also now carries
+  `js_divergence_ci_vs_flux` (`difference`, `ci_95`, `closer_to_dp`): the
+  95% bootstrap interval of the JS-divergence difference between Flux and
+  L_R, transcribed from Appendix Table 1 of the dissertation ("Bootstrap
+  Intervals of the JS Divergence Difference") and cross-checked against the
+  paper's own narrative count (22 requirements favor L_R, I2 favors Flux,
+  C3/C4 not separated). The `*_rq3.txt`/`.out` files are the raw per-term
   computation logs.
 - `<dataset>_r<n>_passrate.txt`: per-run pass rate logs behind RQ4 (fault
   detection); `_deephyperion`/`_imagetransform` suffixes are the MNIST

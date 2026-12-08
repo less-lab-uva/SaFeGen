@@ -13,6 +13,14 @@
     "js_distance": {
       "flux": 0.426,
       "lora": 0.289
+    },
+    "js_divergence_ci_vs_flux": {
+      "difference": 0.0977,
+      "ci_95": [
+        0.0875,
+        0.1083
+      ],
+      "closer_to_dp": "L_R"
     }
   },
   "r2": {
@@ -29,6 +37,14 @@
     "js_distance": {
       "flux": 0.498,
       "lora": 0.094
+    },
+    "js_divergence_ci_vs_flux": {
+      "difference": 0.2394,
+      "ci_95": [
+        0.2339,
+        0.2443
+      ],
+      "closer_to_dp": "L_R"
     }
   },
   "r3": {
@@ -45,6 +61,14 @@
     "js_distance": {
       "flux": 0.473,
       "lora": 0.082
+    },
+    "js_divergence_ci_vs_flux": {
+      "difference": 0.2167,
+      "ci_95": [
+        0.2111,
+        0.222
+      ],
+      "closer_to_dp": "L_R"
     }
   },
   "r4": {
@@ -61,6 +85,14 @@
     "js_distance": {
       "flux": 0.382,
       "lora": 0.112
+    },
+    "js_divergence_ci_vs_flux": {
+      "difference": 0.133,
+      "ci_95": [
+        0.1254,
+        0.1401
+      ],
+      "closer_to_dp": "L_R"
     }
   },
   "r5": {
@@ -77,6 +109,14 @@
     "js_distance": {
       "flux": 0.446,
       "lora": 0.168
+    },
+    "js_divergence_ci_vs_flux": {
+      "difference": 0.1708,
+      "ci_95": [
+        0.1637,
+        0.1783
+      ],
+      "closer_to_dp": "L_R"
     }
   },
   "r6": {
@@ -93,6 +133,14 @@
     "js_distance": {
       "flux": 0.409,
       "lora": 0.083
+    },
+    "js_divergence_ci_vs_flux": {
+      "difference": 0.1607,
+      "ci_95": [
+        0.152,
+        0.1698
+      ],
+      "closer_to_dp": "L_R"
     }
   },
   "r7": {
@@ -109,7 +157,15 @@
     "js_distance": {
       "flux": 0.265,
       "lora": 0.154
+    },
+    "js_divergence_ci_vs_flux": {
+      "difference": 0.0466,
+      "ci_95": [
+        0.0386,
+        0.0504
+      ],
+      "closer_to_dp": "L_R"
     }
   },
-  "_source": "Tables 3 and 4, SaFeGen paper; Table 4.2, SaFeDNN dissertation (JS distance)"
+  "_source": "Tables 3 and 4, SaFeGen paper; Appendix Table 1, SaFeDNN dissertation (95% bootstrap CI)"
 }

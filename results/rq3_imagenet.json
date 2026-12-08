@@ -13,6 +13,14 @@
     "js_distance": {
       "flux": 0.14,
       "lora": 0.112
+    },
+    "js_divergence_ci_vs_flux": {
+      "difference": 0.0071,
+      "ci_95": [
+        0.0051,
+        0.0088
+      ],
+      "closer_to_dp": "L_R"
     }
   },
   "r2": {
@@ -28,6 +36,14 @@
     "js_distance": {
       "flux": 0.099,
       "lora": 0.11
+    },
+    "js_divergence_ci_vs_flux": {
+      "difference": -0.0022,
+      "ci_95": [
+        -0.0036,
+        -0.0008
+      ],
+      "closer_to_dp": "flux"
     }
   },
   "r3": {
@@ -44,6 +60,14 @@
     "js_distance": {
       "flux": 0.164,
       "lora": 0.153
+    },
+    "js_divergence_ci_vs_flux": {
+      "difference": 0.0033,
+      "ci_95": [
+        0.0014,
+        0.0053
+      ],
+      "closer_to_dp": "L_R"
     }
   },
   "r4": {
@@ -60,7 +84,15 @@
     "js_distance": {
       "flux": 0.275,
       "lora": 0.06
+    },
+    "js_divergence_ci_vs_flux": {
+      "difference": 0.072,
+      "ci_95": [
+        0.0688,
+        0.075
+      ],
+      "closer_to_dp": "L_R"
     }
   },
-  "_source": "Tables 3 and 4, SaFeGen paper; Table 4.2, SaFeDNN dissertation (JS distance)"
+  "_source": "Tables 3 and 4, SaFeGen paper; Appendix Table 1, SaFeDNN dissertation (95% bootstrap CI)"
 }

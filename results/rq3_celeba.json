@@ -16,6 +16,14 @@
       "flux": 0.396,
       "lora": 0.354,
       "lora_human": 0.323
+    },
+    "js_divergence_ci_vs_flux": {
+      "difference": 0.0315,
+      "ci_95": [
+        0.0214,
+        0.0357
+      ],
+      "closer_to_dp": "L_R"
     }
   },
   "r2": {
@@ -35,6 +43,14 @@
       "flux": 0.372,
       "lora": 0.354,
       "lora_human": 0.394
+    },
+    "js_divergence_ci_vs_flux": {
+      "difference": 0.0126,
+      "ci_95": [
+        0.0074,
+        0.0191
+      ],
+      "closer_to_dp": "L_R"
     }
   },
   "r3": {
@@ -54,6 +70,14 @@
       "flux": 0.189,
       "lora": 0.193,
       "lora_human": 0.157
+    },
+    "js_divergence_ci_vs_flux": {
+      "difference": -0.0013,
+      "ci_95": [
+        -0.0062,
+        0.0022
+      ],
+      "closer_to_dp": "not separated"
     }
   },
   "r4": {
@@ -73,6 +97,14 @@
       "flux": 0.363,
       "lora": 0.352,
       "lora_human": 0.28
+    },
+    "js_divergence_ci_vs_flux": {
+      "difference": 0.0085,
+      "ci_95": [
+        -0.003,
+        0.0121
+      ],
+      "closer_to_dp": "not separated"
     }
   },
   "r5": {
@@ -92,6 +124,14 @@
       "flux": 0.255,
       "lora": 0.201,
       "lora_human": 0.208
+    },
+    "js_divergence_ci_vs_flux": {
+      "difference": 0.0245,
+      "ci_95": [
+        0.0146,
+        0.0273
+      ],
+      "closer_to_dp": "L_R"
     }
   },
   "r6": {
@@ -111,6 +151,14 @@
       "flux": 0.291,
       "lora": 0.124,
       "lora_human": 0.136
+    },
+    "js_divergence_ci_vs_flux": {
+      "difference": 0.0694,
+      "ci_95": [
+        0.0605,
+        0.0779
+      ],
+      "closer_to_dp": "L_R"
     }
   },
   "r7": {
@@ -130,7 +178,15 @@
       "flux": 0.438,
       "lora": 0.338,
       "lora_human": 0.321
+    },
+    "js_divergence_ci_vs_flux": {
+      "difference": 0.078,
+      "ci_95": [
+        0.0734,
+        0.0879
+      ],
+      "closer_to_dp": "L_R"
     }
   },
-  "_source": "Tables 3 and 4, SaFeGen paper; Table 4.2, SaFeDNN dissertation (JS distance)"
+  "_source": "Tables 3 and 4, SaFeGen paper; Appendix Table 1, SaFeDNN dissertation (95% bootstrap CI)"
 }
