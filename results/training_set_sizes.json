@@ -1,0 +1,45 @@
+{
+  "_source": "Table 3.4, SaFeDNN dissertation (Mozumder), restricted to the 4 datasets/25 requirements in the SaFeGen paper",
+  "sgsm": {
+    "r1": 222,
+    "r2": 5068,
+    "r3": 734,
+    "r4": 3130,
+    "r5": 5347,
+    "r6": 147,
+    "r7": 543
+  },
+  "imagenet": {
+    "r1": 34744,
+    "r2": 895,
+    "r3": 2281,
+    "r4": 11924
+  },
+  "celeba_human": {
+    "r1": 290,
+    "r2": 113,
+    "r3": 237,
+    "r4": 225,
+    "r5": 176,
+    "r6": 129,
+    "r7": 681
+  },
+  "celeba_vqa": {
+    "r1": 501,
+    "r2": 402,
+    "r3": 472,
+    "r4": 738,
+    "r5": 212,
+    "r6": 136,
+    "r7": 822
+  },
+  "mnist": {
+    "r1": 264,
+    "r2": 292,
+    "r3": 200,
+    "r4": 286,
+    "r5": 166,
+    "r6": 120,
+    "r7": 1999
+  }
+}

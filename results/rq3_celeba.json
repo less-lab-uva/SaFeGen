@@ -11,6 +11,11 @@
       "flux": 0.1655,
       "lora_human": 0.1018,
       "lora": 0.1253
+    },
+    "js_distance": {
+      "flux": 0.396,
+      "lora": 0.354,
+      "lora_human": 0.323
     }
   },
   "r2": {
@@ -25,6 +30,11 @@
       "flux": 0.1378,
       "lora_human": 0.1327,
       "lora": 0.1103
+    },
+    "js_distance": {
+      "flux": 0.372,
+      "lora": 0.354,
+      "lora_human": 0.394
     }
   },
   "r3": {
@@ -39,6 +49,11 @@
       "flux": 0.0264,
       "lora_human": 0.018,
       "lora": 0.0326
+    },
+    "js_distance": {
+      "flux": 0.189,
+      "lora": 0.193,
+      "lora_human": 0.157
     }
   },
   "r4": {
@@ -53,6 +68,11 @@
       "flux": 0.1063,
       "lora_human": 0.0626,
       "lora": 0.1123
+    },
+    "js_distance": {
+      "flux": 0.363,
+      "lora": 0.352,
+      "lora_human": 0.28
     }
   },
   "r5": {
@@ -67,6 +87,11 @@
       "flux": 0.0689,
       "lora_human": 0.047,
       "lora": 0.0484
+    },
+    "js_distance": {
+      "flux": 0.255,
+      "lora": 0.201,
+      "lora_human": 0.208
     }
   },
   "r6": {
@@ -81,6 +106,11 @@
       "flux": 0.0928,
       "lora_human": 0.0204,
       "lora": 0.0171
+    },
+    "js_distance": {
+      "flux": 0.291,
+      "lora": 0.124,
+      "lora_human": 0.136
     }
   },
   "r7": {
@@ -95,7 +125,12 @@
       "flux": 0.0166,
       "lora_human": 0.0125,
       "lora": 0.0305
+    },
+    "js_distance": {
+      "flux": 0.438,
+      "lora": 0.338,
+      "lora_human": 0.321
     }
   },
-  "_source": "Tables 3 and 4, SaFeGen paper"
+  "_source": "Tables 3 and 4, SaFeGen paper; Table 4.2, SaFeDNN dissertation (JS distance)"
 }

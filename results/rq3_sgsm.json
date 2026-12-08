@@ -9,6 +9,10 @@
     "js_non_precondition_terms": {
       "flux": 0.0551,
       "lora": 0.0377
+    },
+    "js_distance": {
+      "flux": 0.266,
+      "lora": 0.207
     }
   },
   "r2": {
@@ -21,6 +25,10 @@
     "js_non_precondition_terms": {
       "flux": 0.1503,
       "lora": 0.0344
+    },
+    "js_distance": {
+      "flux": 0.494,
+      "lora": 0.191
     }
   },
   "r3": {
@@ -33,6 +41,10 @@
     "js_non_precondition_terms": {
       "flux": 0.0909,
       "lora": 0.0433
+    },
+    "js_distance": {
+      "flux": 0.465,
+      "lora": 0.218
     }
   },
   "r4": {
@@ -45,6 +57,10 @@
     "js_non_precondition_terms": {
       "flux": 0.2007,
       "lora": 0.0218
+    },
+    "js_distance": {
+      "flux": 0.472,
+      "lora": 0.152
     }
   },
   "r5": {
@@ -57,6 +73,10 @@
     "js_non_precondition_terms": {
       "flux": 0.1254,
       "lora": 0.0329
+    },
+    "js_distance": {
+      "flux": 0.367,
+      "lora": 0.189
     }
   },
   "r6": {
@@ -69,6 +89,10 @@
     "js_non_precondition_terms": {
       "flux": 0.1008,
       "lora": 0.0425
+    },
+    "js_distance": {
+      "flux": 0.432,
+      "lora": 0.195
     }
   },
   "r7": {
@@ -81,7 +105,11 @@
     "js_non_precondition_terms": {
       "flux": 0.2426,
       "lora": 0.0168
+    },
+    "js_distance": {
+      "flux": 0.544,
+      "lora": 0.156
     }
   },
-  "_source": "Tables 3 and 4, SaFeGen paper"
+  "_source": "Tables 3 and 4, SaFeGen paper; Table 4.2, SaFeDNN dissertation (JS distance)"
 }

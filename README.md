@@ -80,14 +80,52 @@ For each glossary term, we split the training data to include an equal number of
 We randomly held out 10\% of the data with and without the glossary term for the validation set. 
 Then, we trained the GTC model over the filtered train set and validated it using the validation set.
 
+## Precondition-Specific Dataset Sizes and GTC Accuracy
+
+For each requirement, $|D_p|$ is the number of images in its precondition-specific dataset (the data a per-requirement LoRA is fine-tuned on), and GTC Accuracy is the held-out test accuracy of the glossary term classifier(s) that judge the requirement's precondition. ImageNet has no GTC, since none of its glossary terms come from an existing annotation or analytic method (every term is decided by VQA). CelebA-HQ lists $|D_p|$ for both label sources, since a human-defined-label LoRA and a VQA-label LoRA are each fine-tuned on their own set; the GTC accuracy is the same for both, since the same held-out, human-labeled test set judges either arm.
+
+|Id|$\lvert D_p \rvert$|GTC Accuracy (%)|
+|:--:|--:|--:|
+|S1|222|90.91|
+|S2|5,068|97.23|
+|S3|734|90.40|
+|S4|3,130|97.12|
+|S5|5,347|97.20|
+|S6|147|92.86|
+|S7|543|98.15|
+|I1|34,744|—|
+|I2|895|—|
+|I3|2,281|—|
+|I4|11,924|—|
+|C1|290 (human) / 501 (VQA)|96.55|
+|C2|113 (human) / 402 (VQA)|72.73|
+|C3|237 (human) / 472 (VQA)|87.50|
+|C4|225 (human) / 738 (VQA)|54.55|
+|C5|176 (human) / 212 (VQA)|100.00|
+|C6|129 (human) / 136 (VQA)|100.00|
+|C7|681 (human) / 822 (VQA)|90.60|
+|M1|264|96.15|
+|M2|292|96.55|
+|M3|200|100.00|
+|M4|286|100.00|
+|M5|166|100.00|
+|M6|120|100.00|
+|M7|1,999|98.10|
+
 ## Result Data
 The results of our experiments can be found in [results/](https://github.com/less-lab-uva/RBT4DNN/tree/main/results). The description of the files are as follows:
 
-- rq1_<em>[dataset]</em>.json: Contains the test and generated data percentage match for the dataset. The dataset value can be mnist, celeba or sgsm.
+- rq1_<em>[dataset]</em>.json: Contains the test and generated data percentage match for the dataset. The dataset value can be mnist, celeba, sgsm or imagenet (imagenet has no "test" key, since it has no GTC). For celeba, "gen" is the VQA-label LoRA ($L_R$) and "gen_human" is the human-label LoRA ($L_R^H$).
 - rq1_<em>[dataset]</em>_fulldata.json: Contains the detail results for the dataset. For each requirement and for each image, this file contains the glossary term classifiers' decision with the image id.
--  <em>[dataset]</em>_rq2.txt: Contains the KID score for each requirements of a dataset.
+- training_set_sizes.json: $|D_p|$ of every requirement (Table 3.4 of the dissertation), also shown above.
+-  <em>[dataset]</em>_rq2.txt: Contains the raw KID computation log for a dataset (Flux or LoRA depending on the run).
+- rq2_<em>[dataset]</em>.json: Mean KID score of generated images vs. Flux and $L_R$ (and $L_R^H$ for celeba) for every requirement; matches Table 2 of the paper.
 -  <em>[dataset]</em>_rq3.txt: contains the detail JS divergence calculation for each requirements of a dataset.
+- rq3_<em>[dataset]</em>.json: JS divergence over all glossary terms and over terms the precondition does not name, plus the JS distance (the square root of the divergence) and the resampling noise floor, for every requirement; matches Tables 3 and 4 of the paper and Table 4.2 of the dissertation. A 95% bootstrap confidence interval of the JS-divergence difference between Flux and $L_R$ (Appendix A.1 of the dissertation) is not yet included here — the dissertation PDF for that appendix is too large for us to fetch from its current location, so this is still outstanding.
 -  <em>[dataset]</em>_r<em>[req]</em>_passrate.txt: Contains passrates for 10 repetitions of the RQ4 study. req is 1-6 for the MNIST and CelebA-HQ datasets and 1-7 for the SGSM dataset. 
+- rq4_manual_study.json: the manual study of the 11 cases with a pass rate below 90% (precondition match, 95% Wilson interval, false-positive rate); matches Table 5.
+- rq5_imagenet.json: classes each of the three ImageNet LCs predicted most often for its failing tests; matches Table 6.
+- rq6_mnist.json: valid/failing test counts and KID of the failing tests for $L_R$, DeepHyperion-CS and Image Transform; matches Table 7.
 
 ### RQ1:
 ![rq1](https://github.com/less-lab-uva/RBT4DNN/blob/main/Figures/rq1.png)
