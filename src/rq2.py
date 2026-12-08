@@ -11,9 +11,14 @@ from torchvision import transforms
 
 from torchmetrics.image.kid import KernelInceptionDistance
 
+REQS = {
+    'imagenet': ['r1', 'r2', 'r3', 'r4'],
+}
+DEFAULT_REQS = ['r1', 'r2', 'r3', 'r4', 'r5', 'r6', 'r7']
+
 # computes KID between real precondition-filtered images and generated images, per requirement
 def main(args):
-    req = ['r1', 'r2', 'r3', 'r4', 'r5', 'r6', 'r7']
+    req = REQS.get(args.dataset, DEFAULT_REQS)
     for r in req:
         print(f'calculating KID for {r}\n\n')
 
