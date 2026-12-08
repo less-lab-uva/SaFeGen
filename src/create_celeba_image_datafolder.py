@@ -140,7 +140,7 @@ def make_requirement_based_dataset(dataset,attribute_1, attribute_2, text,
             img.close()
 
 def dataset_making(req, is_single_attribute = False, vqa = False):
-    dataset = CelebAHQ(split = 'train', im_path = '/project/lesslab/rbt4dnn/StableDiffusion-PyTorch/data/CelebAMask-HQ/', vqa = vqa)
+    dataset = CelebAHQ(split = 'train', im_path = 'data/CelebA-HQ/', vqa = vqa)
     text = {
         'r1': 'The person is wearing eyeglasses and has black hair.',
         'r2': 'The person is wearing eyeglasses and has brown hair.',
